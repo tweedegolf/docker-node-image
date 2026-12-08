@@ -1,14 +1,14 @@
 # Node.js Docker images
-This image contains Node.js, yarn and a postgresql client and basic build
-tools. For yarn we use the 1.0 version distributed from their apt repository.
+This image contains Node.js, a postgresql client and basic build tools. The
+`22` image also contains yarn 1.x from the yarn apt repository; newer images do
+not include yarn.
 Currently these tags are available:
 
-* Node.js 20: `20`
 * Node.js 22: `22`
 * Node.js 24: `24`
 * Node.js 26: `lts`, `latest`
 
-All versions contain node.js at the specified version, npm and yarn. They also
+All versions contain node.js at the specified version and npm. They also
 include the postgresql client applications (e.g. psql and others) and include
 basic build tools allowing you to build C/C++ node.js extensions as well.
 

@@ -12,25 +12,19 @@ jobs:
             latest: true
             lts: true
             debian: trixie
-            postgresql: 18
+            postgresql: 19
             dockerfile: Dockerfile
           - node_version: 24
             latest: false
             lts: false
             debian: trixie
-            postgresql: 18
+            postgresql: 19
             dockerfile: Dockerfile
           - node_version: 22
             latest: false
             lts: false
             debian: bookworm
-            postgresql: 17
-            dockerfile: Dockerfile-old
-          - node_version: 20
-            latest: false
-            lts: false
-            debian: bookworm
-            postgresql: 17
+            postgresql: 19
             dockerfile: Dockerfile-old
     runs-on: ubuntu-latest
     steps:
